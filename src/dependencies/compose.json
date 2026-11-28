@@ -6,8 +6,8 @@
     "arm64": "aarch64"
   },
   "sha256": {
-    "amd64": "b8840f5008c447f41fce0a57ae3adeab42c89b1eb6e6012524bcabbfb4ffbaf6",
-    "arm64": "1a9c918b2fb49b9c87f0018c64b5abd0d30715155e98dc939779fbaee6c414d3"
+    "amd64": "cf2713394ca63900da5d00e0be12045634cea93a504e1ab2f2ae24eed7f2d359",
+    "arm64": "e169103deb35aa6633a78eca0a2a0658275d573dd689a33c839c71badfa00cce"
   },
   "download_url": "https://github.com/docker/compose/releases/download/v{version}/docker-compose-linux-{arch}"
 }
