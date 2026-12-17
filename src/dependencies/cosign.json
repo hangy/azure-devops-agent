@@ -1,6 +1,6 @@
 {
   "name": "cosign",
-  "version": "3.1.6",
+  "version": "3.1.7",
   "sha256": {
     "amd64": "318a99ade4156a0c4113aa983b46c0a0830fa7896a096c63121ee47b610a94c6",
     "arm64": "bbb2ebc765f483cf9fac42da8763dddc2b55b350ee12ea0c44a520a6d6d52334"
